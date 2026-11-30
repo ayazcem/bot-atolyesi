@@ -9,7 +9,7 @@
       "id": "baslangic",
       "emoji": "🥉",
       "ad": "Başlangıç",
-      "fiyat": "1.000",
+      "fiyat": "300",
       "fiyat_not": "tek seferlik",
       "ozet": "Küçük ve orta sunucular için temel yönetim botu.",
       "teslim": "3 gün",
@@ -26,7 +26,7 @@
       "id": "pro",
       "emoji": "🥈",
       "ad": "Pro",
-      "fiyat": "2.500",
+      "fiyat": "750",
       "fiyat_not": "tek seferlik",
       "ozet": "Aktif topluluklar için eğlencesi ve koruması tam bot.",
       "teslim": "5-7 gün",
@@ -45,7 +45,7 @@
       "id": "ozel",
       "emoji": "🥇",
       "ad": "Özel",
-      "fiyat": "5.000",
+      "fiyat": "1.500",
       "fiyat_not": "'den başlayan",
       "ozet": "Aklındaki her sistemi sıfırdan, sana özel yaparız.",
       "teslim": "Birlikte belirlenir",
@@ -62,15 +62,15 @@
   "ekstralar": [
     {
       "ad": "Kaynak kod teslimi",
-      "fiyat": "+500 ₺"
+      "fiyat": "+150 ₺"
     },
     {
       "ad": "Botun 7/24 açık kalacağı sunucuya kurulum",
-      "fiyat": "+300 ₺"
+      "fiyat": "+100 ₺"
     },
     {
       "ad": "Teslim sonrası yeni özellik",
-      "fiyat": "250 ₺'den başlayan"
+      "fiyat": "75 ₺'den başlayan"
     }
   ],
   "sss": [
