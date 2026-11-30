@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sana özel Discord botu • FPStrap Bot Atölyesi</title>
+<meta name="description" content="Kendi adın ve logonla çalışan Discord botu: kayıt, ticket, müzik, Guard, çekiliş, Roblox rütbe eşitleme. Paketini seç, Discord'dan sipariş ver.">
+<meta property="og:title" content="Sana özel Discord botu">
+<meta property="og:description" content="Kayıt, ticket, müzik, Guard, çekiliş ve daha fazlası; senin adınla çalışan bir bot.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<header class="ust">
+  <a class="marka" href="#" id="marka">FPStrap Bot Atölyesi</a>
+  <nav>
+    <a href="#neler">Özellikler</a>
+    <a href="#paketler">Paketler</a>
+    <a href="#sss">Sorular</a>
+    <a class="dugme kucuk" data-davet href="#">Sipariş ver</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ HERO: gerçek bir Discord sohbeti ============ -->
+  <section class="hero">
+    <div class="hero-yazi">
+      <h1>Sunucuna özel bot, senin adınla.</h1>
+      <p class="giris">Kayıt kapısından müziğe, ticket'tan sunucu korumasına kadar ne lazımsa tek botta topluyoruz. Adını ve logosunu sen seçiyorsun; sunucuna tek linkle ekleniyor.</p>
+      <div class="hero-dugmeler">
+        <a class="dugme" href="#paketler">Paketleri gör</a>
+        <a class="dugme ikincil" data-davet href="#">Discord'da konuş</a>
+      </div>
+      <p class="kucuk-not">Ödemenin yarısı iş başlarken, yarısı bot elindeyken.</p>
+    </div>
+
+    <div class="dc" aria-label="Örnek: bot bir komutla sunucuyu kuruyor">
+      <div class="dc-ust"><span class="dc-kanal">#</span> bot-komut</div>
+      <div class="dc-akis" id="akis">
+        <div class="mesaj" data-adim="1">
+          <div class="av av-kisi">K</div>
+          <div><div class="kim">kaanbey <span class="zaman">Bugün 21:04</span></div>
+            <div class="komut"><span>/sunucukur</span> tür: Askeri Kamp</div></div>
+        </div>
+        <div class="mesaj" data-adim="2">
+          <div class="av av-bot">🤖</div>
+          <div><div class="kim">Kışla Bot <span class="bot-etiket">UYGULAMA</span> <span class="zaman">Bugün 21:04</span></div>
+            <div class="gomulu yesil">
+              <b>✅ Sunucun hazır</b>
+              <span>67 rol, 117 kanal, kayıt kapısı, ticket ve 9 log kanalı kuruldu.</span>
+              <div class="ilerleme"><i></i></div>
+            </div></div>
+        </div>
+        <div class="mesaj" data-adim="3">
+          <div class="av av-kisi2">E</div>
+          <div><div class="kim">elif.04 <span class="zaman">Bugün 21:06</span></div>
+            <div class="komut"><span>/çal</span> şarkı: tarkan şımarık</div></div>
+        </div>
+        <div class="mesaj" data-adim="4">
+          <div class="av av-bot">🤖</div>
+          <div><div class="kim">Kışla Bot <span class="bot-etiket">UYGULAMA</span> <span class="zaman">Bugün 21:06</span></div>
+            <div class="gomulu mor">
+              <b>🎵 Şimdi çalıyor</b>
+              <span>Tarkan — Şımarık • 🔊 Sohbet 1</span>
+              <div class="dc-butonlar"><i>⏸</i><i>⏭</i><i>🔀</i><i>⏹</i></div>
+            </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ÖZELLİKLER ============ -->
+  <section id="neler" class="bolum">
+    <h2>Botuna ekleyebileceğin sistemler</h2>
+    <p class="bolum-giris">Hepsi şu an gerçek sunucularda çalışan sistemler. Paketini seçerken hangilerinin dahil olduğuna bak.</p>
+    <dl class="sistemler">
+      <div><dt><code>/sunucukur</code> Otomatik kurulum</dt><dd>Askeri kamp, RP, FPS ya da sohbet sunucusu: roller, kanallar ve izinler tek komutla.</dd></div>
+      <div><dt><code>✅ Kayıt</code> Sunucu kapısı</dt><dd>Yeni gelen sadece kuralları görür; butona basıp kayıt olunca her yer açılır.</dd></div>
+      <div><dt><code>🎫 Ticket</code> Destek sistemi</dt><dd>Kişiye özel kanal, üstlenme, kapatınca konuşma kaydı log kanalına.</dd></div>
+      <div><dt><code>🎧 Sesli destek</code> Bekleme salonu</dt><dd>Üye beklemeye girer, yetkili tek butonla onu destek odasına çeker.</dd></div>
+      <div><dt><code>/çal</code> Müzik</dt><dd>Şarkı adı ya da YouTube linki; sıra, karıştırma ve butonlu kontrol.</dd></div>
+      <div><dt><code>🛡️ Guard</code> Sunucu koruması</dt><dd>Kanal silen, toplu ban atan yetkiliyi durdurur, yaptığını geri alır. Raid, spam ve küfür filtresi.</dd></div>
+      <div><dt><code>/cekilis</code> Çekiliş</dt><dd>Butonla katılım, süre dolunca otomatik kazanan, yeniden çekme.</dd></div>
+      <div><dt><code>/verify</code> Roblox rütbesi</dt><dd>Roblox grubundaki rütbe Discord rolüne kendiliğinden yansır.</dd></div>
+      <div><dt><code>💬 DM</code> Yapay zekâ</dt><dd>Bota özelden yazan yetkililerle Türkçe sohbet eden asistan.</dd></div>
+      <div><dt><code>🖥️ Panel</code> Web kontrol paneli</dt><dd>Ayarları, logları ve duyuruları tarayıcıdan yönet.</dd></div>
+      <div><dt><code>/slot</code> Ekonomi ve oyunlar</dt><dd>Günlük ödül, çalışma, zar, rulet ve sıralama.</dd></div>
+      <div><dt><code>📁 Log</code> 9 ayrı kayıt</dt><dd>Silinen mesaj, giriş-çıkış, roller, sesler, cezalar… hepsi ayrı kanalda.</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============ PAKETLER ============ -->
+  <section id="paketler" class="bolum">
+    <h2>Paketler</h2>
+    <p class="bolum-giris">Fiyatlar tek seferlik. Listede olmayan bir şey istiyorsan Özel paketi seç, birlikte planlayalım.</p>
+    <div class="paketler" id="paketListe">
+      <p class="yukleniyor">Paketler yükleniyor…</p>
+    </div>
+    <div class="ekstra-satir">
+      <div>
+        <h3>Ekstralar</h3>
+        <ul id="ekstralar"></ul>
+      </div>
+      <div>
+        <h3>Ödeme</h3>
+        <p id="odeme"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SİPARİŞ ADIMLARI (gerçek sıra) ============ -->
+  <section class="bolum adimlar-bolum">
+    <h2>Sipariş nasıl ilerler?</h2>
+    <ol class="adimlar">
+      <li><b>Discord'a katıl</b><span>Aşağıdaki butonla sunucumuza gir, <em>🛒 bot-paketleri</em> kanalını aç.</span></li>
+      <li><b>Paketini seç</b><span>Menüden paketi seç, botunun adını ve ne yapmasını istediğini yaz.</span></li>
+      <li><b>Fiyatı netleştir</b><span>Sana özel sipariş kanalında kesin fiyatı ve teslim süresini konuşuruz.</span></li>
+      <li><b>Teslim al</b><span>%50 ile iş başlar. Botu test edip beğenince kalanı ödersin, bot senin.</span></li>
+    </ol>
+  </section>
+
+  <!-- ============ SSS ============ -->
+  <section id="sss" class="bolum">
+    <h2>Sık sorulanlar</h2>
+    <div class="sss" id="sssListe"></div>
+  </section>
+
+  <section class="kapanis">
+    <h2>Botunun adını şimdiden düşün.</h2>
+    <p>Gerisini birlikte yaparız. Sorun varsa önce Discord'da sor, sipariş vermek zorunda değilsin.</p>
+    <a class="dugme buyuk" data-davet href="#">Discord sunucumuza katıl</a>
+  </section>
+</main>
+
+<footer>
+  <span id="altMarka">FPStrap Bot Atölyesi</span>
+  <span>Ödemeler sadece Discord'daki sipariş ticket'ında verilen bilgilere yapılır. Bizden biri gibi DM atıp ödeme isteyenlere güvenme.</span>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

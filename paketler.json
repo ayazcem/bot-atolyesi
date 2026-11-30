@@ -1,0 +1,98 @@
+{
+  "_aciklama": "Bot mağazası paketleri. Hem Discord'daki #bot-paketleri paneli hem satış sitesi buradan okur. Fiyatı değiştirince: Discord paneli 3 dk içinde kendini yeniler, site için masaüstündeki 'Siteyi Yayınla' kısayoluna çift tıkla.",
+  "marka": "FPStrap Bot Atölyesi",
+  "discord_davet": "https://discord.gg/tF656HMhGP",
+  "para_birimi": "₺",
+  "odeme": "Ödeme IBAN veya Papara ile yapılır; bilgiler sipariş ticket'ında yetkili tarafından verilir. %50 iş başlarken, %50 teslimde ödenir.",
+  "paketler": [
+    {
+      "id": "baslangic",
+      "emoji": "🥉",
+      "ad": "Başlangıç",
+      "fiyat": "1.000",
+      "fiyat_not": "tek seferlik",
+      "ozet": "Küçük ve orta sunucular için temel yönetim botu.",
+      "teslim": "3 gün",
+      "ozellikler": [
+        "Botun adı ve profil resmi senin seçtiğin gibi",
+        "Kayıt sistemi ve hoş geldin mesajı",
+        "Ticket (destek) sistemi",
+        "Moderasyon: ban, kick, susturma, uyarı",
+        "Silinen mesaj, giriş-çıkış ve ceza logları",
+        "1 düzeltme hakkı, 7 gün ücretsiz destek"
+      ]
+    },
+    {
+      "id": "pro",
+      "emoji": "🥈",
+      "ad": "Pro",
+      "fiyat": "2.500",
+      "fiyat_not": "tek seferlik",
+      "ozet": "Aktif topluluklar için eğlencesi ve koruması tam bot.",
+      "teslim": "5-7 gün",
+      "populer": true,
+      "ozellikler": [
+        "Başlangıç paketindeki her şey",
+        "Müzik: YouTube'dan şarkı çalma, sıra, butonlar",
+        "Çekiliş ve ekonomi / şans oyunları",
+        "Sesli destek bekleme ve çağırma sistemi",
+        "Guard: nuke, raid, spam ve küfür koruması",
+        "Tek komutla otomatik sunucu kurulumu",
+        "3 düzeltme hakkı, 30 gün ücretsiz destek"
+      ]
+    },
+    {
+      "id": "ozel",
+      "emoji": "🥇",
+      "ad": "Özel",
+      "fiyat": "5.000",
+      "fiyat_not": "'den başlayan",
+      "ozet": "Aklındaki her sistemi sıfırdan, sana özel yaparız.",
+      "teslim": "Birlikte belirlenir",
+      "ozellikler": [
+        "Pro paketindeki her şey",
+        "İstediğin özel sistemler (rütbe, branş, oyun içi entegrasyon)",
+        "Roblox grup rütbesi ↔ Discord rol eşitleme",
+        "Tarayıcıdan yönetilen web kontrol paneli",
+        "Yapay zekâ ile sohbet eden bot",
+        "30 gün sınırsız düzeltme, 60 gün ücretsiz destek"
+      ]
+    }
+  ],
+  "ekstralar": [
+    {
+      "ad": "Kaynak kod teslimi",
+      "fiyat": "+500 ₺"
+    },
+    {
+      "ad": "Botun 7/24 açık kalacağı sunucuya kurulum",
+      "fiyat": "+300 ₺"
+    },
+    {
+      "ad": "Teslim sonrası yeni özellik",
+      "fiyat": "250 ₺'den başlayan"
+    }
+  ],
+  "sss": [
+    [
+      "Bot ne zaman teslim edilir?",
+      "Paketteki süre, ödemenin ilk yarısı yapılıp ne istediğin netleştikten sonra başlar. Her aşamada ticket'tan bilgi veririz."
+    ],
+    [
+      "Ödemeyi nasıl yapıyorum?",
+      "Sipariş ticket'ında yetkili IBAN veya Papara bilgisini verir. %50 iş başlarken, kalan %50 bot teslim edilip sen onaylayınca ödenir."
+    ],
+    [
+      "Bot benim sunucumda nasıl çalışacak?",
+      "Botu kendi Discord hesabına ekleriz, sunucuna davet linkiyle girer. 7/24 açık kalması için uygun bir sunucuya kurulumunu da yapabiliriz."
+    ],
+    [
+      "Sonradan özellik ekletebilir miyim?",
+      "Evet. Destek süren içindeki küçük düzeltmeler ücretsiz, yeni özellikler ayrıca fiyatlandırılır."
+    ],
+    [
+      "İstediğim sistem listede yok, yapılır mı?",
+      "Büyük ihtimalle evet. Özel paketi seç ve ne istediğini anlat; yapılabilirliğini ve fiyatını ticket'ta konuşuruz."
+    ]
+  ]
+}
