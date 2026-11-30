@@ -35,7 +35,9 @@ fetch("paketler.json", {cache: "no-cache"})
         <div class="fiyat">${esc(p.fiyat)} ${pb}<small>${fiyatNotu(p.fiyat_not).trim()}</small></div>
         <ul>${p.ozellikler.map(o => `<li${/her şey$/.test(o) ? ' class="dahil"' : ""}>${esc(o)}</li>`).join("")}</ul>
         <div class="teslim">Teslim: ${esc(p.teslim)}</div>
-        <a class="dugme" href="${esc(davet)}" target="_blank" rel="noopener">${esc(p.ad)} paketini sipariş et</a>
+        ${/^https:\/\//.test(p.link || "")
+          ? `<a class="dugme" href="${esc(p.link)}" target="_blank" rel="noopener">hesap.com.tr'de satın al</a>`
+          : `<a class="dugme" href="${esc(davet)}" target="_blank" rel="noopener">${esc(p.ad)} paketini sipariş et</a>`}
       </article>`).join("");
 
     document.getElementById("ekstralar").innerHTML = (v.ekstralar || [])

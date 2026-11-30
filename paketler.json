@@ -1,9 +1,9 @@
 {
-  "_aciklama": "Bot mağazası paketleri. Hem Discord'daki #bot-paketleri paneli hem satış sitesi buradan okur. Fiyatı değiştirince: Discord paneli 3 dk içinde kendini yeniler, site için masaüstündeki 'Siteyi Yayınla' kısayoluna çift tıkla.",
+  "_aciklama": "Bot mağazası paketleri. Hem Discord'daki #bot-paketleri paneli hem satış sitesi buradan okur. Fiyatı değiştirince: Discord paneli 3 dk içinde kendini yeniler, site için masaüstündeki 'Siteyi Yayınla' kısayoluna çift tıkla. Her paketin 'link' alanına hesap.com.tr ilan linkini yaz; boşsa buton Discord'a gider.",
   "marka": "FPStrap Bot Atölyesi",
   "discord_davet": "https://discord.gg/tF656HMhGP",
   "para_birimi": "₺",
-  "odeme": "Ödeme IBAN veya Papara ile yapılır; bilgiler sipariş ticket'ında yetkili tarafından verilir. %50 iş başlarken, %50 teslimde ödenir.",
+  "odeme": "Ödeme hesap.com.tr üzerinden yapılır: parayı site tutar, bot teslim edilip sen onaylayınca bize aktarır. Bilgilerin ve paran güvende.",
   "paketler": [
     {
       "id": "baslangic",
@@ -20,7 +20,8 @@
         "Moderasyon: ban, kick, susturma, uyarı",
         "Silinen mesaj, giriş-çıkış ve ceza logları",
         "1 düzeltme hakkı, 7 gün ücretsiz destek"
-      ]
+      ],
+      "link": ""
     },
     {
       "id": "pro",
@@ -39,7 +40,8 @@
         "Guard: nuke, raid, spam ve küfür koruması",
         "Tek komutla otomatik sunucu kurulumu",
         "3 düzeltme hakkı, 30 gün ücretsiz destek"
-      ]
+      ],
+      "link": ""
     },
     {
       "id": "ozel",
@@ -56,7 +58,8 @@
         "Tarayıcıdan yönetilen web kontrol paneli",
         "Yapay zekâ ile sohbet eden bot",
         "30 gün sınırsız düzeltme, 60 gün ücretsiz destek"
-      ]
+      ],
+      "link": ""
     }
   ],
   "ekstralar": [
@@ -76,11 +79,15 @@
   "sss": [
     [
       "Bot ne zaman teslim edilir?",
-      "Paketteki süre, ödemenin ilk yarısı yapılıp ne istediğin netleştikten sonra başlar. Her aşamada ticket'tan bilgi veririz."
+      "Paketteki süre, ne istediğin netleştikten ve sipariş verildikten sonra başlar. Her aşamada Discord'daki sipariş kanalından bilgi veririz."
     ],
     [
       "Ödemeyi nasıl yapıyorum?",
-      "Sipariş ticket'ında yetkili IBAN veya Papara bilgisini verir. %50 iş başlarken, kalan %50 bot teslim edilip sen onaylayınca ödenir."
+      "Paketin hesap.com.tr ilanından satın alırsın. Parayı hesap.com.tr tutar; bot teslim edilip sen onaylayınca bize geçer. Bot gelmezse paran iade edilir."
+    ],
+    [
+      "Satın almadan önce konuşabilir miyim?",
+      "Evet, önerimiz de bu. Discord'da sipariş ticket'ı aç, ne istediğini anlat; uygun paketi birlikte seçelim, sonra ilandan satın al."
     ],
     [
       "Bot benim sunucumda nasıl çalışacak?",
